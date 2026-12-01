@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jawahar Infant Raja J · GTM Systems & Marketing Intelligence</title>
-<meta name="description" content="Jawahar Infant Raja J builds and runs the marketing intelligence, ops and AI platform a B2B SaaS marketing team works on: signals, account intelligence, digital workers, dashboards and the martech stack.">
+<meta name="description" content="Jawahar Infant Raja J builds and runs the marketing intelligence, ops and AI platform a B2B SaaS marketing team works on: signals, account intelligence, apps, AI agents, dashboards and the martech stack.">
 <meta property="og:title" content="Jawahar Infant Raja J · GTM Systems & Marketing Intelligence">
-<meta property="og:description" content="$1.9M marketing-generated pipeline · 44.8% lower martech spend · 6 apps and a set of AI digital workers in weekly use.">
+<meta property="og:description" content="$1.9M marketing-generated pipeline · 44.8% lower martech spend · 6 apps + 5 AI agents in daily use by the team.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -95,6 +95,13 @@ section.block{padding:76px 0 24px}
 .item span{display:block;font-size:13.5px;color:var(--muted);line-height:1.45;margin-top:4px}
 .item.dim{opacity:.28}
 .item.hit{border-color:var(--accent);transform:translateY(-1px)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.half{border:1px dashed var(--border);border-radius:12px;padding:12px}
+.hh{display:flex;align-items:baseline;gap:8px;margin:0 2px 10px}
+.hh b{font:800 15px var(--display);color:var(--accent)}
+.hh small{font:500 12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.half .item{min-width:0;flex:1 1 100%}
+.item .to{display:block;font:500 12px var(--mono);font-style:normal;color:var(--info);margin-top:8px}
 .flow{display:flex;justify-content:center;color:var(--track);font:500 13px var(--mono)}
 
 /* work */
@@ -147,6 +154,15 @@ details[open] .chev{transform:rotate(180deg)}
 .contact p{margin-top:12px;opacity:.8}
 .contact .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
 .contact .btn{background:transparent;color:var(--ground);border-color:color-mix(in srgb,var(--ground) 35%,transparent)}
+.mailwrap{position:relative;display:inline-block}
+.mailmenu{position:absolute;z-index:30;top:calc(100% + 8px);left:0;min-width:260px;background:var(--surface);color:var(--ink);border:1px solid var(--border);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.18);padding:6px;display:grid;gap:2px}
+.mailmenu[hidden]{display:none}
+.mailmenu a{display:block;padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font:500 14.5px var(--body)}
+.mailmenu a:hover,.mailmenu a:focus{background:var(--ground);outline:none}
+.copyrow{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--border);margin-top:4px;padding:10px 6px 6px 12px}
+.copyrow .addr{font:500 13px var(--mono);color:var(--muted)}
+.copybtn{font:600 13px var(--body);padding:7px 12px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:var(--on-accent);cursor:pointer}
+.contact .mailmenu{left:auto;right:0}
 .contact .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 footer{padding:0 0 40px;font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -156,11 +172,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .pillars,.rhythm{grid-template-columns:1fr 1fr}
   .quotes{grid-template-columns:1fr}
   .layer{grid-template-columns:1fr}
+  .duo{grid-template-columns:1fr}
   .case .body{grid-template-columns:1fr}
   details.case summary{grid-template-columns:110px 1fr 24px}
   nav.top{display:none}
   #theme{margin-left:auto}
   .contact .row{justify-content:flex-start}
+  .contact .mailmenu{left:0;right:auto}
 }
 @media (max-width:600px){
   .wrap{padding:0 18px}
@@ -200,10 +218,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <span class="pill">Open to GTM systems, marketing intelligence and RevOps roles</span>
       <p class="eyebrow">Jawahar Infant Raja J · Chennai, India</p>
       <h1>I run the platform a marketing team <em>works on</em>, not just the tools it buys.</h1>
-      <p class="lede">At Kissflow I own the Marketing Intelligence, Ops &amp; AI Platform: the signals, account intelligence, digital workers, dashboards and martech stack that every marketing role and region depends on. I build it inside licences we already pay for, ship it in small weekly releases and keep it only if a number says it works.</p>
+      <p class="lede">At Kissflow I own the Marketing Intelligence, Ops &amp; AI Platform: the signals, account intelligence, apps, AI agents (digital workers), dashboards and martech stack that every marketing role and region depends on. I build it inside licences we already pay for, ship it in small weekly releases and keep it only if a number says it works.</p>
       <div class="cta">
-        <a class="btn primary" href="mailto:jawainfantraja@gmail.com">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+        <div class="mailwrap"><button class="btn primary mailbtn" type="button" aria-haspopup="true" aria-expanded="false">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</button><div class="mailmenu" role="menu" hidden>
+        <a role="menuitem" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jawainfantraja@gmail.com&amp;su=Hello%20Jawahar" target="_blank" rel="noopener">Draft in Gmail</a>
+        <a role="menuitem" href="https://outlook.office.com/mail/deeplink/compose?to=jawainfantraja@gmail.com&amp;subject=Hello%20Jawahar" target="_blank" rel="noopener">Draft in Outlook</a>
+        <a role="menuitem" href="mailto:jawainfantraja@gmail.com?subject=Hello%20Jawahar">Open my mail app</a>
+        <div class="copyrow"><span class="addr">jawainfantraja@gmail.com</span><button type="button" class="copybtn">Copy</button></div>
+      </div></div>
         <a class="btn" href="Jawahar_Infant_Raja_Resume.pdf" download>Download résumé</a>
         <a class="link" href="#work">See the work</a>
       </div>
@@ -213,7 +236,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="kpi"><b>$1.9M</b><span>marketing-generated pipeline in 11 months</span></div>
       <div class="kpi"><b>34</b><span>CIO introductions, a quarter at Fortune/Global 500 companies</span></div>
       <div class="kpi"><b>44.8%</b><span>lower annual marketing subscription spend</span></div>
-      <div class="kpi"><b>6 apps</b><span>plus a set of AI digital workers in weekly use</span></div>
+      <div class="kpi"><b>6 apps + 5 AI agents</b><span>in daily use by the team: the agents do the work, the apps show it</span></div>
       <div class="kpi"><b>Same hour</b><span>from a target-account website visit to a scored alert for the rep</span></div>
       <div class="kpi"><b>1 day</b><span>to publish 36 SEO posts that used to take a month</span></div>
     </aside>
@@ -226,7 +249,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <p class="sec-intro">The role exists so every person on the marketing team works with systems that make them faster. A system only counts when it is in production, used every week and measured against a benchmark.</p>
     <div class="pillars">
       <div class="card"><span class="tag">Intelligence</span><h3>Who is in market, and why</h3><p>Account intelligence, intent scoring and buying-signal alerts for BDRs and Client Partners across North America and the Middle East.</p></div>
-      <div class="card"><span class="tag">Systems &amp; AI</span><h3>Apps and digital workers</h3><p>Production apps and Claude Code digital workers for content, SEO, PR, paid and outbound, each with an owner and a benchmark.</p></div>
+      <div class="card"><span class="tag">Systems &amp; AI</span><h3>Apps and AI agents</h3><p>AI agents that do the work across content, SEO, PR and outbound, and the apps where the team sees and acts on it. All in daily use, each with an owner and a benchmark.</p></div>
       <div class="card"><span class="tag">Stack &amp; vendors</span><h3>A stack that earns its cost</h3><p>Every tool, agency and service from evaluation to exit: usage data before renewals, SLAs enforced, contracts run with Legal.</p></div>
       <div class="card"><span class="tag">Data</span><h3>The record the motion runs on</h3><p>Target-account universe by region and vertical, customer and alumni data, event and website signals, kept clean in the CRM.</p></div>
     </div>
@@ -253,20 +276,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="item" data-teams="lead"><b>Attribution model</b><span>Deal credit across ads, organic, events and referrals</span></div>
       </div></div>
       <div class="flow">▲</div>
-      <div class="layer"><div class="lab"><b>Digital workers</b><small>Built in Claude Code</small></div><div class="items">
-        <div class="item" data-teams="content"><b>SEO Analyst</b><span>Finds competing pages and technical issues, applies approved fixes in the CMS</span></div>
-        <div class="item" data-teams="sales"><b>Email Outreach agent</b><span>Researches prospects, drafts personal outreach, runs follow-ups</span></div>
-        <div class="item" data-teams="pr"><b>LinkedIn Editor</b><span>Drafts and edits posts to the brand voice rules</span></div>
-        <div class="item" data-teams="pr content"><b>PR &amp; AEO agents</b><span>Prompt runs, discovery and pitch drafting for AI-answer visibility</span></div>
-      </div></div>
-      <div class="flow">▲</div>
-      <div class="layer"><div class="lab"><b>Apps</b><small>In production</small></div><div class="items">
-        <div class="item" data-teams="sales"><b>Account Pulse</b><span>SDR portal: alerts, scores, signal history and account briefs</span></div>
-        <div class="item" data-teams="content"><b>Blog Studio</b><span>Brief to published post, with source checks and hero images</span></div>
-        <div class="item" data-teams="pr"><b>Event Intelligence</b><span>Which events to attend, with target-account coverage</span></div>
-        <div class="item" data-teams="pr"><b>Media Intelligence</b><span>Coverage and podcast tracking for PR</span></div>
-        <div class="item" data-teams="sales lead"><b>Regional ABM Tracker</b><span>Accounts by region, owner and stage, synced with the CRM</span></div>
-        <div class="item" data-teams="lead"><b>AI maturity assessment</b><span>Scores each team member from co-pilot to integrated</span></div>
+      <div class="layer"><div class="lab"><b>Apps + AI agents</b><small>Work together, in daily use</small></div><div class="duo">
+        <div class="half"><div class="hh"><b>AI agents</b><small>Do the work</small></div><div class="items">
+          <div class="item" data-teams="content"><b>SEO Analyst</b><span>Finds competing pages and technical issues, applies approved fixes in the CMS</span><em class="to">Shows in: Organic dashboard</em></div>
+          <div class="item" data-teams="sales"><b>Email Outreach agent</b><span>Researches prospects, drafts personal outreach, runs follow-ups</span><em class="to">Shows in: Account Pulse</em></div>
+          <div class="item" data-teams="pr"><b>LinkedIn Editor</b><span>Drafts and edits posts to the brand voice rules</span><em class="to">Shows in: Media Intelligence</em></div>
+          <div class="item" data-teams="pr"><b>PR pitching agent</b><span>Media discovery and pitch drafting for each story</span><em class="to">Shows in: Media Intelligence</em></div>
+          <div class="item" data-teams="pr content"><b>AEO visibility agent</b><span>Runs buyer prompts across AI answer engines and tracks where we are cited</span><em class="to">Shows in: Organic dashboard</em></div>
+        </div></div>
+        <div class="half"><div class="hh"><b>Apps</b><small>Where the team sees it</small></div><div class="items">
+          <div class="item" data-teams="sales"><b>Account Pulse</b><span>SDR portal: alerts, scores, signal history and account briefs</span></div>
+          <div class="item" data-teams="content"><b>Blog Studio</b><span>Brief to published post, with source checks and hero images</span></div>
+          <div class="item" data-teams="pr"><b>Event Intelligence</b><span>Which events to attend, with target-account coverage</span></div>
+          <div class="item" data-teams="pr"><b>Media Intelligence</b><span>Coverage and podcast tracking for PR</span></div>
+          <div class="item" data-teams="sales lead"><b>Regional ABM Tracker</b><span>Accounts by region, owner and stage, synced with the CRM</span></div>
+          <div class="item" data-teams="lead"><b>AI maturity assessment</b><span>Scores each team member from co-pilot to integrated</span></div>
+        </div></div>
       </div></div>
       <div class="flow">▲</div>
       <div class="layer"><div class="lab"><b>Signals</b><small>Same hour</small></div><div class="items">
@@ -280,7 +305,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <div class="item" data-teams="sales paid lead"><b>Account universe</b><span>TAM by region and vertical, tiered to the enterprise ICP</span></div>
         <div class="item" data-teams="sales"><b>Account intelligence engine</b><span>400 dossiers an hour on Workspace and Gemini, zero API cost</span></div>
         <div class="item" data-teams="sales paid"><b>Waterfall enrichment</b><span>Several providers in order, high fill rate, low cost per record</span></div>
-        <div class="item" data-teams="lead content pr paid sales"><b>Marketing Brain</b><span>Shared memory every agent and worker reads from</span></div>
+        <div class="item" data-teams="lead content pr paid sales"><b>Marketing Brain</b><span>Shared memory every AI agent reads from</span></div>
       </div></div>
     </div>
   </div>
@@ -316,11 +341,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </div>
       </details>
       <details class="case">
-        <summary><div class="big">4,601<small>URLs, first run</small></div><div><h3>Digital workers, built before the platform shipped</h3><p class="sum">Marketing's AI workers in Claude Code, each with an owner and an evaluation gate.</p></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <summary><div class="big">4,601<small>URLs, first run</small></div><div><h3>AI agents the team uses every day</h3><p class="sum">Five AI agents (digital workers) that do the work, with results landing in the apps the team already uses.</p></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
         <div class="body">
-          <div><h4>Problem</h4><p>The company's own digital worker platform was not yet released, but SEO, outreach and PR work could not wait.</p></div>
-          <div><h4>Decision</h4><p>Build the workers in Claude Code to the same layered design, reading one shared brain, so they move onto the platform when it ships.</p></div>
-          <div><h4>Result</h4><ul><li>SEO Analyst reviewed 4,601 URLs and found 131 competing-page conflicts on its first run</li><li>Outreach, LinkedIn and PR workers in weekly use</li></ul></div>
+          <div><h4>Problem</h4><p>SEO, outreach and PR work could not wait for the company's own agent platform, which was not yet released.</p></div>
+          <div><h4>Decision</h4><p>Build the agents in Claude Code, all reading one shared brain, and send their output into the apps each team already works in: Account Pulse, Media Intelligence and the organic dashboard.</p></div>
+          <div><h4>Result</h4><ul><li>SEO Analyst reviewed 4,601 URLs and found 131 competing-page conflicts on its first run</li><li>All five agents in daily use by SEO, outbound, PR and content</li></ul></div>
         </div>
       </details>
       <details class="case">
@@ -352,7 +377,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="sec-head"><span class="num">05</span><h2>Path</h2></div>
     <p class="sec-intro">I started by sourcing people for hard-to-fill roles. Swap candidate for account and that is prospecting; every role since has added systems on top of that craft.</p>
     <div class="path">
-      <div class="stop"><span class="when">Apr 2025 – now</span><h3>Kissflow</h3><div class="role">Associate, ABM &amp; Research Analyst · owner, Marketing Intelligence, Ops &amp; AI Platform</div><p>Grew from outbound operations into owning marketing's intelligence, systems, digital workers, martech stack and vendors across five regions. Also wrote the requirement and shortlist for a senior Houston hire that went to CEO interviews, and stood up a group company's outbound GTM.</p></div>
+      <div class="stop"><span class="when">Apr 2025 – now</span><h3>Kissflow</h3><div class="role">Associate, ABM &amp; Research Analyst · owner, Marketing Intelligence, Ops &amp; AI Platform</div><p>Grew from outbound operations into owning marketing's intelligence, systems, apps and AI agents, martech stack and vendors across five regions. Also wrote the requirement and shortlist for a senior Houston hire that went to CEO interviews, and stood up a group company's outbound GTM.</p></div>
       <div class="stop"><span class="when">Jan 2024 – Mar 2025</span><h3>Klenty</h3><div class="role">Marketing Operations Analyst</div><p>Automated pipelines across HubSpot and Pipedrive, built the dashboards sales leadership decided from, and launched visitor-triggered sequences: the first version of my signal-to-rep systems.</p></div>
       <div class="stop"><span class="when">Oct 2021 – Nov 2022</span><h3>Diamondpick</h3><div class="role">Junior Executive, Human Resources</div><p>Full-cycle hiring for niche roles, where I learned to build a search, verify a record and keep a pipeline accurate as it changes.</p></div>
       <div class="stop"><span class="when">2017 – 2021</span><h3>B.Tech, Biotechnology</h3><div class="role">Kalaignarkarunanidhi Institute of Technology</div><p>Training in method: hypothesis, test, measure before and after, keep what survives the data.</p></div>
@@ -374,10 +399,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <section class="wrap" id="contact">
   <div class="contact">
-    <div><h2>Hiring for GTM systems, marketing intelligence or RevOps?</h2><p>I'm looking for a role where I own the platform a revenue team runs on. Email is the fastest way to reach me.</p></div>
+    <div><h2>Hiring for GTM systems, marketing intelligence or RevOps?</h2><p>I'm looking for a role where I own the platform a revenue team runs on. LinkedIn is the fastest way to reach me.</p></div>
     <div class="row">
-      <a class="btn primary" href="mailto:jawainfantraja@gmail.com">jawainfantraja@gmail.com</a>
-      <a class="btn" href="https://www.linkedin.com/in/jawaharinfant-raja" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn primary" href="https://www.linkedin.com/in/jawahar-infant-raja/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      <div class="mailwrap"><button class="btn mailbtn" type="button" aria-haspopup="true" aria-expanded="false">Email me</button><div class="mailmenu" role="menu" hidden>
+        <a role="menuitem" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jawainfantraja@gmail.com&amp;su=Hello%20Jawahar" target="_blank" rel="noopener">Draft in Gmail</a>
+        <a role="menuitem" href="https://outlook.office.com/mail/deeplink/compose?to=jawainfantraja@gmail.com&amp;subject=Hello%20Jawahar" target="_blank" rel="noopener">Draft in Outlook</a>
+        <a role="menuitem" href="mailto:jawainfantraja@gmail.com?subject=Hello%20Jawahar">Open my mail app</a>
+        <div class="copyrow"><span class="addr">jawainfantraja@gmail.com</span><button type="button" class="copybtn">Copy</button></div>
+      </div></div>
       <a class="btn" href="Jawahar_Infant_Raja_Resume.pdf" download>Résumé (PDF)</a>
     </div>
   </div>
@@ -405,6 +435,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       it.classList.toggle('dim',!on); it.classList.toggle('hit',on&&t!=='all');
     });
   });});
+  document.querySelectorAll('.mailwrap').forEach(function(w){
+    var b=w.querySelector('.mailbtn'), m=w.querySelector('.mailmenu');
+    b.addEventListener('click',function(e){e.stopPropagation();var open=m.hidden;
+      document.querySelectorAll('.mailmenu').forEach(function(x){x.hidden=true;});
+      document.querySelectorAll('.mailbtn').forEach(function(x){x.setAttribute('aria-expanded','false');});
+      m.hidden=!open; b.setAttribute('aria-expanded',open?'true':'false');});
+    m.addEventListener('click',function(e){e.stopPropagation();});
+    var c=w.querySelector('.copybtn');
+    c.addEventListener('click',function(){
+      var addr='jawainfantraja@gmail.com';
+      function done(){c.textContent='Copied';setTimeout(function(){c.textContent='Copy';},1800);}
+      function fallback(){var t=document.createElement('textarea');t.value=addr;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){c.textContent='Select & copy';}document.body.removeChild(t);}
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(addr).then(done,fallback);}else{fallback();}
+    });
+  });
+  document.addEventListener('click',function(){document.querySelectorAll('.mailmenu').forEach(function(x){x.hidden=true;});document.querySelectorAll('.mailbtn').forEach(function(x){x.setAttribute('aria-expanded','false');});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.mailmenu').forEach(function(x){x.hidden=true;});}});
 })();
 </script>
 </body>
