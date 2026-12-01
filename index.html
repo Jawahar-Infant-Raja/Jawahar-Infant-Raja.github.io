@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jawahar Infant Raja J · GTM Systems & Marketing Intelligence</title>
+<meta name="description" content="Jawahar Infant Raja J builds and runs the marketing intelligence, ops and AI platform a B2B SaaS marketing team works on: signals, account intelligence, digital workers, dashboards and the martech stack.">
+<meta property="og:title" content="Jawahar Infant Raja J · GTM Systems & Marketing Intelligence">
+<meta property="og:description" content="$1.9M marketing-generated pipeline · 44.8% lower martech spend · 6 apps and a set of AI digital workers in weekly use.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#F0EDE2;--surface:#FBF9F3;--ink:#241A12;--muted:#6B5A4A;--border:#D6CFBD;
+  --accent:#7A3B69;--info:#9C5088;--good:#55701A;--warn:#7B4A2D;--on-accent:#FBF9F3;--track:#CFC7B3;
+  --display:'Archivo','Helvetica Neue',Arial,sans-serif;
+  --body:'IBM Plex Sans','Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;
+  --bar:60px;--wrap:1104px;--r:14px;
+}
+:root[data-theme="dark"]{
+  --ground:#14100A;--surface:#211710;--ink:#F0EDE2;--muted:#B8AFA2;--border:#3A2A1C;
+  --accent:#B77CA3;--info:#C590B6;--good:#9CB05C;--warn:#C58A62;--on-accent:#14100A;--track:#4A3726;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 16px)}
+body{background:var(--ground);color:var(--ink);font:400 16.5px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+h1,h2,h3,h4{font-family:var(--display);color:var(--ink)}
+.mono{font-family:var(--mono)}
+.muted{color:var(--muted)}
+
+/* bar */
+header.bar{position:sticky;top:0;z-index:50;height:var(--bar);background:color-mix(in srgb,var(--ground) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+header.bar .wrap{height:100%;display:flex;align-items:center;gap:24px}
+.brand{font:800 17px/1 var(--display);text-decoration:none;letter-spacing:-.2px;white-space:nowrap}
+nav.top{margin-left:auto;display:flex;gap:22px}
+nav.top a{font-size:14px;color:var(--muted);text-decoration:none}
+nav.top a:hover{color:var(--ink)}
+.icon-btn{background:none;border:0;color:var(--ink);cursor:pointer;width:36px;height:36px;border-radius:10px;display:grid;place-items:center}
+.icon-btn:hover{background:var(--surface)}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px/1 var(--body);padding:13px 20px;border-radius:10px;text-decoration:none;border:1px solid var(--border);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.small{padding:9px 14px;font-size:14px}
+.btn:hover{filter:brightness(1.04)}
+.link{color:var(--accent);font-weight:600;text-underline-offset:4px}
+
+/* hero */
+.hero{padding:72px 0 40px}
+.hero .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:start}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--good);background:color-mix(in srgb,var(--good) 14%,transparent);border:1px solid color-mix(in srgb,var(--good) 35%,transparent);padding:6px 12px;border-radius:999px}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--good);box-shadow:0 0 0 3px color-mix(in srgb,var(--good) 25%,transparent)}
+.eyebrow{margin:26px 0 12px;color:var(--muted)}
+.hero h1{font-weight:800;font-size:clamp(38px,5.4vw,60px);line-height:1.03;letter-spacing:-.022em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.lede{margin-top:22px;font-size:18.5px;line-height:1.62;max-width:600px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px}
+
+.kpis{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:0}
+.kpis h2{grid-column:1/-1;font-size:15px;font-weight:700;padding-bottom:14px;border-bottom:1px solid var(--border)}
+.kpi{padding:16px 4px;border-bottom:1px solid var(--border)}
+.kpi:nth-child(odd){padding-left:16px;border-left:1px solid var(--border)}
+.kpi:nth-last-child(-n+2){border-bottom:0}
+.kpi b{display:block;font:800 30px/1.05 var(--display);letter-spacing:-.02em;color:var(--accent)}
+.kpi span{display:block;margin-top:6px;font-size:13.5px;line-height:1.4;color:var(--muted)}
+
+/* sections */
+section.block{padding:76px 0 24px}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:28px}
+.sec-head .num{font:500 13px var(--mono);color:var(--accent)}
+.sec-head h2{font-size:clamp(26px,3.2vw,34px);font-weight:800;letter-spacing:-.015em}
+.sec-intro{max-width:720px;color:var(--muted);margin:-12px 0 30px}
+
+/* own */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:22px}
+.pillars .card h3{font-size:18px;font-weight:800;margin:10px 0 8px;letter-spacing:-.01em}
+.pillars .card p{font-size:15px;color:var(--muted)}
+.tag{font:500 12px var(--mono);color:var(--info);text-transform:uppercase;letter-spacing:.06em}
+
+/* platform */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{font:500 14px var(--body);padding:8px 14px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--muted);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.stack{display:grid;gap:12px}
+.layer{display:grid;grid-template-columns:200px 1fr;gap:18px;align-items:stretch}
+.layer .lab{background:var(--ink);color:var(--ground);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;justify-content:center}
+.layer .lab b{font:800 16px/1.2 var(--display)}
+.layer .lab small{font-size:12.5px;opacity:.75;margin-top:4px}
+.items{display:flex;flex-wrap:wrap;gap:10px;align-content:center}
+.item{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;min-width:190px;flex:1 1 190px;transition:opacity .2s,border-color .2s,transform .2s;cursor:default}
+.item b{display:block;font:700 15px/1.3 var(--display)}
+.item span{display:block;font-size:13.5px;color:var(--muted);line-height:1.45;margin-top:4px}
+.item.dim{opacity:.28}
+.item.hit{border-color:var(--accent);transform:translateY(-1px)}
+.flow{display:flex;justify-content:center;color:var(--track);font:500 13px var(--mono)}
+
+/* work */
+.cases{display:grid;gap:14px}
+details.case{background:var(--surface);border:1px solid var(--border);border-radius:var(--r);overflow:hidden}
+details.case summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:150px 1fr 28px;gap:22px;align-items:center;padding:22px 24px}
+details.case summary::-webkit-details-marker{display:none}
+.case .big{font:800 34px/1 var(--display);color:var(--accent);letter-spacing:-.02em}
+.case .big small{display:block;font:500 12px/1.3 var(--mono);color:var(--muted);margin-top:6px;letter-spacing:0}
+.case h3{font-size:20px;font-weight:800;letter-spacing:-.01em}
+.case .sum{font-size:15px;color:var(--muted);margin-top:4px}
+.case .chev{transition:transform .2s;color:var(--muted)}
+details[open] .chev{transform:rotate(180deg)}
+.case .body{padding:0 24px 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;border-top:1px solid var(--border);padding-top:20px;margin:0 0 0}
+.case .body h4{font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--info);margin-bottom:8px}
+.case .body p,.case .body li{font-size:15px}
+.case .body ul{padding-left:18px}
+
+/* recognition */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.quote p{font:600 18px/1.45 var(--display);letter-spacing:-.005em}
+.quote .who{margin-top:14px;font-size:14px;color:var(--muted)}
+
+/* rhythm */
+.rhythm{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rhythm .card h3{font-size:17px;font-weight:800;margin-bottom:8px}
+.rhythm .card p{font-size:15px;color:var(--muted)}
+.rhythm .when{font:500 12px var(--mono);color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+
+/* path */
+.path{position:relative;display:grid;gap:18px;padding-left:28px}
+.path::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--track)}
+.stop{position:relative}
+.stop::before{content:"";position:absolute;left:-27px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--ground);border:3px solid var(--accent)}
+.stop .when{font:500 13px var(--mono);color:var(--muted)}
+.stop h3{font-size:20px;font-weight:800;margin:2px 0 4px}
+.stop .role{font-size:15px;color:var(--info);font-weight:500}
+.stop p{margin-top:6px;max-width:760px}
+
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--border);border-radius:var(--r);background:var(--surface);overflow:hidden}
+.tools div{padding:16px 20px;border-bottom:1px solid var(--border)}
+.tools div:nth-child(odd){border-right:1px solid var(--border)}
+.tools b{display:block;font:700 14px var(--display);margin-bottom:4px}
+.tools span{font-size:14.5px;color:var(--muted)}
+
+/* contact */
+.contact{margin:76px 0 40px;background:var(--ink);color:var(--ground);border-radius:20px;padding:48px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center}
+.contact h2{color:var(--ground);font-size:clamp(26px,3.4vw,38px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.contact p{margin-top:12px;opacity:.8}
+.contact .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.contact .btn{background:transparent;color:var(--ground);border-color:color-mix(in srgb,var(--ground) 35%,transparent)}
+.contact .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+footer{padding:0 0 40px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:960px){
+  .hero .grid,.contact{grid-template-columns:1fr}
+  .pillars,.rhythm{grid-template-columns:1fr 1fr}
+  .quotes{grid-template-columns:1fr}
+  .layer{grid-template-columns:1fr}
+  .case .body{grid-template-columns:1fr}
+  details.case summary{grid-template-columns:110px 1fr 24px}
+  nav.top{display:none}
+  #theme{margin-left:auto}
+  .contact .row{justify-content:flex-start}
+}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  .pillars,.rhythm,.tools{grid-template-columns:1fr}
+  .tools div:nth-child(odd){border-right:0}
+  .kpi b{font-size:24px}
+  details.case summary{grid-template-columns:1fr 24px}
+  .case .big{display:none}
+  .contact{padding:30px}
+  .brand{font-size:15px}
+  header.bar .wrap{gap:10px}
+  .btn.small{padding:8px 10px}
+}
+@media print{header.bar,.filters,.contact .row{display:none}details.case .body{display:grid}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">Jawahar Infant Raja J</a>
+    <nav class="top" aria-label="Sections">
+      <a href="#own">What I own</a><a href="#platform">Platform</a><a href="#work">Selected work</a><a href="#rhythm">How I work</a><a href="#path">Path</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="icon-btn" id="theme" aria-label="Switch colour theme" title="Switch theme">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <a class="btn small" href="Jawahar_Infant_Raja_Resume.pdf" download>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Résumé</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="pill">Open to GTM systems, marketing intelligence and RevOps roles</span>
+      <p class="eyebrow">Jawahar Infant Raja J · Chennai, India</p>
+      <h1>I run the platform a marketing team <em>works on</em>, not just the tools it buys.</h1>
+      <p class="lede">At Kissflow I own the Marketing Intelligence, Ops &amp; AI Platform: the signals, account intelligence, digital workers, dashboards and martech stack that every marketing role and region depends on. I build it inside licences we already pay for, ship it in small weekly releases and keep it only if a number says it works.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:jawainfantraja@gmail.com">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+        <a class="btn" href="Jawahar_Infant_Raja_Resume.pdf" download>Download résumé</a>
+        <a class="link" href="#work">See the work</a>
+      </div>
+    </div>
+    <aside class="kpis" aria-label="Impact at Kissflow">
+      <h2>Impact at Kissflow, since April 2025</h2>
+      <div class="kpi"><b>$1.9M</b><span>marketing-generated pipeline in 11 months</span></div>
+      <div class="kpi"><b>34</b><span>CIO introductions, a quarter at Fortune/Global 500 companies</span></div>
+      <div class="kpi"><b>44.8%</b><span>lower annual marketing subscription spend</span></div>
+      <div class="kpi"><b>6 apps</b><span>plus a set of AI digital workers in weekly use</span></div>
+      <div class="kpi"><b>Same hour</b><span>from a target-account website visit to a scored alert for the rep</span></div>
+      <div class="kpi"><b>1 day</b><span>to publish 36 SEO posts that used to take a month</span></div>
+    </aside>
+  </div>
+</section>
+
+<section class="block" id="own">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">01</span><h2>What I own</h2></div>
+    <p class="sec-intro">The role exists so every person on the marketing team works with systems that make them faster. A system only counts when it is in production, used every week and measured against a benchmark.</p>
+    <div class="pillars">
+      <div class="card"><span class="tag">Intelligence</span><h3>Who is in market, and why</h3><p>Account intelligence, intent scoring and buying-signal alerts for BDRs and Client Partners across North America and the Middle East.</p></div>
+      <div class="card"><span class="tag">Systems &amp; AI</span><h3>Apps and digital workers</h3><p>Production apps and Claude Code digital workers for content, SEO, PR, paid and outbound, each with an owner and a benchmark.</p></div>
+      <div class="card"><span class="tag">Stack &amp; vendors</span><h3>A stack that earns its cost</h3><p>Every tool, agency and service from evaluation to exit: usage data before renewals, SLAs enforced, contracts run with Legal.</p></div>
+      <div class="card"><span class="tag">Data</span><h3>The record the motion runs on</h3><p>Target-account universe by region and vertical, customer and alumni data, event and website signals, kept clean in the CRM.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="platform">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">02</span><h2>The platform, layer by layer</h2></div>
+    <p class="sec-intro">Each layer feeds the one above it. Pick a team to see what it uses every week.</p>
+    <div class="filters" role="group" aria-label="Filter by team">
+      <button class="chip" aria-pressed="true" data-team="all">Everyone</button>
+      <button class="chip" aria-pressed="false" data-team="sales">BDRs &amp; Client Partners</button>
+      <button class="chip" aria-pressed="false" data-team="content">Content &amp; SEO</button>
+      <button class="chip" aria-pressed="false" data-team="pr">Brand, PR &amp; events</button>
+      <button class="chip" aria-pressed="false" data-team="paid">Paid media</button>
+      <button class="chip" aria-pressed="false" data-team="lead">Leadership</button>
+    </div>
+    <div class="stack" id="stack">
+      <div class="layer"><div class="lab"><b>Dashboards</b><small>Decide</small></div><div class="items">
+        <div class="item" data-teams="lead sales"><b>ABM dashboard</b><span>Target-account coverage, engagement and owners in one view</span></div>
+        <div class="item" data-teams="paid lead"><b>Paid performance</b><span>Spend to reach, convert and penetrate a target account, by region and channel</span></div>
+        <div class="item" data-teams="content lead"><b>Organic performance</b><span>Traffic to lead by page and silo, with an SEO error monitor</span></div>
+        <div class="item" data-teams="lead"><b>Attribution model</b><span>Deal credit across ads, organic, events and referrals</span></div>
+      </div></div>
+      <div class="flow">▲</div>
+      <div class="layer"><div class="lab"><b>Digital workers</b><small>Built in Claude Code</small></div><div class="items">
+        <div class="item" data-teams="content"><b>SEO Analyst</b><span>Finds competing pages and technical issues, applies approved fixes in the CMS</span></div>
+        <div class="item" data-teams="sales"><b>Email Outreach agent</b><span>Researches prospects, drafts personal outreach, runs follow-ups</span></div>
+        <div class="item" data-teams="pr"><b>LinkedIn Editor</b><span>Drafts and edits posts to the brand voice rules</span></div>
+        <div class="item" data-teams="pr content"><b>PR &amp; AEO agents</b><span>Prompt runs, discovery and pitch drafting for AI-answer visibility</span></div>
+      </div></div>
+      <div class="flow">▲</div>
+      <div class="layer"><div class="lab"><b>Apps</b><small>In production</small></div><div class="items">
+        <div class="item" data-teams="sales"><b>Account Pulse</b><span>SDR portal: alerts, scores, signal history and account briefs</span></div>
+        <div class="item" data-teams="content"><b>Blog Studio</b><span>Brief to published post, with source checks and hero images</span></div>
+        <div class="item" data-teams="pr"><b>Event Intelligence</b><span>Which events to attend, with target-account coverage</span></div>
+        <div class="item" data-teams="pr"><b>Media Intelligence</b><span>Coverage and podcast tracking for PR</span></div>
+        <div class="item" data-teams="sales lead"><b>Regional ABM Tracker</b><span>Accounts by region, owner and stage, synced with the CRM</span></div>
+        <div class="item" data-teams="lead"><b>AI maturity assessment</b><span>Scores each team member from co-pilot to integrated</span></div>
+      </div></div>
+      <div class="flow">▲</div>
+      <div class="layer"><div class="lab"><b>Signals</b><small>Same hour</small></div><div class="items">
+        <div class="item" data-teams="sales paid"><b>Website visitor alerts</b><span>Enterprise and target-account visits, scored, in Google Chat</span></div>
+        <div class="item" data-teams="sales"><b>Account news monitor</b><span>M&amp;A, leadership change and expansion across the TAM</span></div>
+        <div class="item" data-teams="sales"><b>Champion job changes</b><span>Former customer users and C-suite moves, for warm entry</span></div>
+        <div class="item" data-teams="paid lead"><b>Campaign &amp; spend alerts</b><span>Daily ad metrics and tool-renewal reminders</span></div>
+      </div></div>
+      <div class="flow">▲</div>
+      <div class="layer"><div class="lab"><b>Data</b><small>The record</small></div><div class="items">
+        <div class="item" data-teams="sales paid lead"><b>Account universe</b><span>TAM by region and vertical, tiered to the enterprise ICP</span></div>
+        <div class="item" data-teams="sales"><b>Account intelligence engine</b><span>400 dossiers an hour on Workspace and Gemini, zero API cost</span></div>
+        <div class="item" data-teams="sales paid"><b>Waterfall enrichment</b><span>Several providers in order, high fill rate, low cost per record</span></div>
+        <div class="item" data-teams="lead content pr paid sales"><b>Marketing Brain</b><span>Shared memory every agent and worker reads from</span></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="work">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">03</span><h2>Selected work</h2></div>
+    <p class="sec-intro">Five pieces of work, each with the problem, what I decided and what changed. Open any one for the detail.</p>
+    <div class="cases">
+      <details class="case" open>
+        <summary><div class="big">$1.9M<small>pipeline</small></div><div><h3>An account universe the whole outbound motion runs on</h3><p class="sum">Every account and contact the BDRs engaged came from it.</p></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="body">
+          <div><h4>Problem</h4><p>Regional teams were prospecting from lists nobody owned, with no shared definition of a target account.</p></div>
+          <div><h4>Decision</h4><p>One global account universe, tiered to the enterprise ICP by region and vertical, with signals layered on top rather than separate lists per team.</p></div>
+          <div><h4>Result</h4><ul><li>$1.9M marketing-generated pipeline in 11 months</li><li>34 CIO introductions, 25% at Fortune/Global 500 companies</li><li>35 sales-accepted opportunities</li></ul></div>
+        </div>
+      </details>
+      <details class="case">
+        <summary><div class="big">44.8%<small>spend cut</small></div><div><h3>A martech stack that earns its cost</h3><p class="sum">Annual marketing subscriptions from $116.8K to $64.4K.</p></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="body">
+          <div><h4>Problem</h4><p>Procurement records overstated spend, listed tools long since dropped and counted other teams' seats as marketing's.</p></div>
+          <div><h4>Decision</h4><p>Audit every subscription line against invoices and usage with Finance, rebuild what we could in-house, and put every renewal on data.</p></div>
+          <div><h4>Result</h4><ul><li>Spend down 44.8% to $64.4K a year</li><li>$8.7K annualised savings in one quarter</li><li>Every tool tracked with renewal alerts</li></ul></div>
+        </div>
+      </details>
+      <details class="case">
+        <summary><div class="big">&lt;1 hr<small>visit to alert</small></div><div><h3>Buying signals the same hour, not next week</h3><p class="sum">Target-account visits reach the owning rep as a scored alert.</p></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="body">
+          <div><h4>Problem</h4><p>Website intent from target accounts appeared in a weekly report, after the moment to act had passed.</p></div>
+          <div><h4>Decision</h4><p>Write the scoring logic in-house (pages, time on site, source, target-account match, content intent) and push it to where reps already work.</p></div>
+          <div><h4>Result</h4><ul><li>Live for North America and the Middle East</li><li>An SDR playbook for acting on each signal</li><li>Account Pulse gives reps the history behind every alert</li></ul></div>
+        </div>
+      </details>
+      <details class="case">
+        <summary><div class="big">4,601<small>URLs, first run</small></div><div><h3>Digital workers, built before the platform shipped</h3><p class="sum">Marketing's AI workers in Claude Code, each with an owner and an evaluation gate.</p></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="body">
+          <div><h4>Problem</h4><p>The company's own digital worker platform was not yet released, but SEO, outreach and PR work could not wait.</p></div>
+          <div><h4>Decision</h4><p>Build the workers in Claude Code to the same layered design, reading one shared brain, so they move onto the platform when it ships.</p></div>
+          <div><h4>Result</h4><ul><li>SEO Analyst reviewed 4,601 URLs and found 131 competing-page conflicts on its first run</li><li>Outreach, LinkedIn and PR workers in weekly use</li></ul></div>
+        </div>
+      </details>
+      <details class="case">
+        <summary><div class="big">30 → 1<small>days to publish</small></div><div><h3>A month of content, published in a day</h3><p class="sum">Blog Creator: 36 SEO posts written in two days and published in one.</p></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="body">
+          <div><h4>Problem</h4><p>AI drafts ignored our buyers' jobs-to-be-done, industry context and house style, so every post needed a rewrite.</p></div>
+          <div><h4>Decision</h4><p>A multi-step agentic workflow with research, sourced links, SEO rules, a content rulebook and an editorial checkpoint at each step.</p></div>
+          <div><h4>Result</h4><ul><li>36 US Education posts in one run after sign-off</li><li>The CEO called it great and sent it to the VP of Product for a product review</li></ul></div>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="rhythm">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">04</span><h2>How I work</h2></div>
+    <div class="rhythm">
+      <div class="card"><span class="when">Weekly</span><h3>Ship small, report back</h3><p>A Friday ship report: what shipped, who used it, what it changed, what's next.</p></div>
+      <div class="card"><span class="when">Every system</span><h3>Hardened and measured</h3><p>An owner, failure alerts, a usage number and an impact number, all in one registry.</p></div>
+      <div class="card"><span class="when">Monthly</span><h3>Scan, test, adopt</h3><p>New AI and martech tools tested against a benchmark, pushed live or dropped with a reason.</p></div>
+      <div class="card"><span class="when">Every renewal</span><h3>Decide on data</h3><p>Usage pulled before renewals; vendors that miss an SLA hear about it within a month.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="path">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">05</span><h2>Path</h2></div>
+    <p class="sec-intro">I started by sourcing people for hard-to-fill roles. Swap candidate for account and that is prospecting; every role since has added systems on top of that craft.</p>
+    <div class="path">
+      <div class="stop"><span class="when">Apr 2025 – now</span><h3>Kissflow</h3><div class="role">Associate, ABM &amp; Research Analyst · owner, Marketing Intelligence, Ops &amp; AI Platform</div><p>Grew from outbound operations into owning marketing's intelligence, systems, digital workers, martech stack and vendors across five regions. Also wrote the requirement and shortlist for a senior Houston hire that went to CEO interviews, and stood up a group company's outbound GTM.</p></div>
+      <div class="stop"><span class="when">Jan 2024 – Mar 2025</span><h3>Klenty</h3><div class="role">Marketing Operations Analyst</div><p>Automated pipelines across HubSpot and Pipedrive, built the dashboards sales leadership decided from, and launched visitor-triggered sequences: the first version of my signal-to-rep systems.</p></div>
+      <div class="stop"><span class="when">Oct 2021 – Nov 2022</span><h3>Diamondpick</h3><div class="role">Junior Executive, Human Resources</div><p>Full-cycle hiring for niche roles, where I learned to build a search, verify a record and keep a pipeline accurate as it changes.</p></div>
+      <div class="stop"><span class="when">2017 – 2021</span><h3>B.Tech, Biotechnology</h3><div class="role">Kalaignarkarunanidhi Institute of Technology</div><p>Training in method: hypothesis, test, measure before and after, keep what survives the data.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="tools">
+  <div class="wrap">
+    <div class="sec-head"><span class="num">06</span><h2>What I build with</h2></div>
+    <div class="tools">
+      <div><b>AI &amp; build</b><span>Claude Code, LLM agents, MCP, OpenAI and Gemini APIs, Apps Script, Kissflow apps, n8n, Zapier, Google Cloud</span></div>
+      <div><b>GTM data &amp; intent</b><span>ZoomInfo, Apollo, Clay, Factors, LinkedIn Sales Navigator, waterfall enrichment</span></div>
+      <div><b>CRM &amp; outbound</b><span>HubSpot, Orum, Salesforge, email infrastructure and deliverability</span></div>
+      <div><b>SEO, AEO &amp; web</b><span>Semrush, Ahrefs, Screaming Frog, Search Console, Bing Webmaster, GA4</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="contact">
+  <div class="contact">
+    <div><h2>Hiring for GTM systems, marketing intelligence or RevOps?</h2><p>I'm looking for a role where I own the platform a revenue team runs on. Email is the fastest way to reach me.</p></div>
+    <div class="row">
+      <a class="btn primary" href="mailto:jawainfantraja@gmail.com">jawainfantraja@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/jawaharinfant-raja" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="Jawahar_Infant_Raja_Resume.pdf" download>Résumé (PDF)</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Jawahar Infant Raja J · Chennai, India</span><span class="mono">Updated December 2026</span></div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement, key='jir-theme';
+  try{var saved=localStorage.getItem(key); if(saved) root.setAttribute('data-theme',saved); else if(window.matchMedia('(prefers-color-scheme: dark)').matches) root.setAttribute('data-theme','dark');}catch(e){}
+  document.getElementById('theme').addEventListener('click',function(){
+    var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem(key,next);}catch(e){}
+  });
+  var chips=document.querySelectorAll('.chip'), items=document.querySelectorAll('#stack .item');
+  chips.forEach(function(c){c.addEventListener('click',function(){
+    chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+    c.setAttribute('aria-pressed','true');
+    var t=c.getAttribute('data-team');
+    items.forEach(function(it){
+      var on=t==='all'||(it.getAttribute('data-teams')||'').split(' ').indexOf(t)>-1;
+      it.classList.toggle('dim',!on); it.classList.toggle('hit',on&&t!=='all');
+    });
+  });});
+})();
+</script>
+</body>
+</html>
